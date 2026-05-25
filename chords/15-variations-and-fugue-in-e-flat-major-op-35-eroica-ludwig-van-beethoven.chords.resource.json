@@ -176,11 +176,19 @@
         "type": "string"
       },
       {
-        "name": "diminuendo_line",
+        "name": "GradualTempoChange",
         "type": "string"
       },
       {
-        "name": "crescendo_line",
+        "name": "GradualTempoChange_rit.",
+        "type": "string"
+      },
+      {
+        "name": "decrescendo_hairpin",
+        "type": "string"
+      },
+      {
+        "name": "diminuendo_line",
         "type": "string"
       },
       {
@@ -188,7 +196,7 @@
         "type": "string"
       },
       {
-        "name": "decrescendo_hairpin",
+        "name": "crescendo_line",
         "type": "string"
       },
       {
@@ -200,19 +208,11 @@
         "title": "Pedal Point",
         "description": "Specified as Roman numeral.",
         "type": "string"
-      },
-      {
-        "name": "GradualTempoChange",
-        "type": "string"
-      },
-      {
-        "name": "GradualTempoChange_rit.",
-        "type": "string"
       }
     ],
     "facet": "chords",
-    "identifier": "iG4SlGRDX_3oDg",
-    "filepath": "chords/iG4SlGRDX_3oDg.schema.yaml",
+    "identifier": "OePr0Mbl0aiEAQ",
+    "filepath": "chords/OePr0Mbl0aiEAQ.schema.yaml",
     "used_in": "15-variations-and-fugue-in-e-flat-major-op-35-eroica-ludwig-van-beethoven"
   },
   "creator": {
@@ -227,6 +227,6 @@
     },
     "softwareVersion": "2.6.2"
   },
-  "git_revision": "06f6aece23c964a6420d032a29626ee906bfad27",
-  "git_tag": "06f6aec"
+  "git_revision": "99d439a4db31e279fa4e03a810c4ee6037b9cee9",
+  "git_tag": "99d439a"
 }

@@ -1,0 +1,59 @@
+Warnings encountered during the last execution of ms3 review
+============================================================
+
+VOLTAS_WITH_DIFFERING_LENGTHS_WARNING (4, 225) ms3.Parse.beethoven_eroica_variations_op35.15-variations-and-fugue-in-e-flat-major-op-35-eroica-variations-ludwig-van-beethoven
+	Volta group of MC 225 contains voltas with different lengths: [2, 1] Check for correct computation of MNs and copy this message into an IGNORED_WARNINGS file to make the warning disappear.
+VOLTAS_WITH_DIFFERING_LENGTHS_WARNING (4, 245) ms3.Parse.beethoven_eroica_variations_op35.15-variations-and-fugue-in-e-flat-major-op-35-eroica-variations-ludwig-van-beethoven
+	Volta group of MC 245 contains voltas with different lengths: [1, 2] Check for correct computation of MNs and copy this message into an IGNORED_WARNINGS file to make the warning disappear.
+VOLTAS_WITH_DIFFERING_LENGTHS_WARNING (4, 254) ms3.Parse.beethoven_eroica_variations_op35.15-variations-and-fugue-in-e-flat-major-op-35-eroica-variations-ludwig-van-beethoven
+	Volta group of MC 254 contains voltas with different lengths: [2, 1] Check for correct computation of MNs and copy this message into an IGNORED_WARNINGS file to make the warning disappear.
+VOLTAS_WITH_DIFFERING_LENGTHS_WARNING (4, 275) ms3.Parse.beethoven_eroica_variations_op35.15-variations-and-fugue-in-e-flat-major-op-35-eroica-variations-ludwig-van-beethoven
+	Volta group of MC 275 contains voltas with different lengths: [2, 1] Check for correct computation of MNs and copy this message into an IGNORED_WARNINGS file to make the warning disappear.
+VOLTAS_WITH_DIFFERING_LENGTHS_WARNING (4, 305) ms3.Parse.beethoven_eroica_variations_op35.15-variations-and-fugue-in-e-flat-major-op-35-eroica-variations-ludwig-van-beethoven
+	Volta group of MC 305 contains voltas with different lengths: [2, 1] Check for correct computation of MNs and copy this message into an IGNORED_WARNINGS file to make the warning disappear.
+INCORRECT_VOLTA_MN_WARNING (2, 73) ms3.Parse.beethoven_eroica_variations_op35.15-variations-and-fugue-in-e-flat-major-op-35-eroica-variations-ludwig-van-beethoven
+	MC 73, the 1st measure of a 2nd volta, should have MN 72, not MN 73.
+INCORRECT_VOLTA_MN_WARNING (2, 82) ms3.Parse.beethoven_eroica_variations_op35.15-variations-and-fugue-in-e-flat-major-op-35-eroica-variations-ludwig-van-beethoven
+	MC 82, the 1st measure of a 2nd volta, should have MN 81, not MN 82.
+INCORRECT_VOLTA_MN_WARNING (2, 164) ms3.Parse.beethoven_eroica_variations_op35.15-variations-and-fugue-in-e-flat-major-op-35-eroica-variations-ludwig-van-beethoven
+	MC 164, the 1st measure of a 2nd volta, should have MN 163, not MN 164.
+INCORRECT_VOLTA_MN_WARNING (2, 173) ms3.Parse.beethoven_eroica_variations_op35.15-variations-and-fugue-in-e-flat-major-op-35-eroica-variations-ludwig-van-beethoven
+	MC 173, the 1st measure of a 2nd volta, should have MN 172, not MN 173.
+INCORRECT_VOLTA_MN_WARNING (2, 227) ms3.Parse.beethoven_eroica_variations_op35.15-variations-and-fugue-in-e-flat-major-op-35-eroica-variations-ludwig-van-beethoven
+	MC 227, the 1st measure of a 2nd volta, should have MN 225, not MN 227.
+INCORRECT_VOLTA_MN_WARNING (2, 246) ms3.Parse.beethoven_eroica_variations_op35.15-variations-and-fugue-in-e-flat-major-op-35-eroica-variations-ludwig-van-beethoven
+	MC 246, the 1st measure of a 2nd volta, should have MN 245, not MN 246.
+INCORRECT_VOLTA_MN_WARNING (2, 256) ms3.Parse.beethoven_eroica_variations_op35.15-variations-and-fugue-in-e-flat-major-op-35-eroica-variations-ludwig-van-beethoven
+	MC 256, the 1st measure of a 2nd volta, should have MN 254, not MN 256.
+INCORRECT_VOLTA_MN_WARNING (2, 267) ms3.Parse.beethoven_eroica_variations_op35.15-variations-and-fugue-in-e-flat-major-op-35-eroica-variations-ludwig-van-beethoven
+	MC 267, the 1st measure of a 2nd volta, should have MN 265, not MN 267.
+INCORRECT_VOLTA_MN_WARNING (2, 268) ms3.Parse.beethoven_eroica_variations_op35.15-variations-and-fugue-in-e-flat-major-op-35-eroica-variations-ludwig-van-beethoven
+	MC 268, the 2nd measure of a 2nd volta, should have MN 266, not MN 268.
+INCORRECT_VOLTA_MN_WARNING (2, 277) ms3.Parse.beethoven_eroica_variations_op35.15-variations-and-fugue-in-e-flat-major-op-35-eroica-variations-ludwig-van-beethoven
+	MC 277, the 1st measure of a 2nd volta, should have MN 275, not MN 277.
+INCORRECT_VOLTA_MN_WARNING (2, 287) ms3.Parse.beethoven_eroica_variations_op35.15-variations-and-fugue-in-e-flat-major-op-35-eroica-variations-ludwig-van-beethoven
+	MC 287, the 1st measure of a 2nd volta, should have MN 286, not MN 287.
+INCORRECT_VOLTA_MN_WARNING (2, 307) ms3.Parse.beethoven_eroica_variations_op35.15-variations-and-fugue-in-e-flat-major-op-35-eroica-variations-ludwig-van-beethoven
+	MC 307, the 1st measure of a 2nd volta, should have MN 305, not MN 307.
+INCORRECT_VOLTA_MN_WARNING (2, 316) ms3.Parse.beethoven_eroica_variations_op35.15-variations-and-fugue-in-e-flat-major-op-35-eroica-variations-ludwig-van-beethoven
+	MC 316, the 1st measure of a 2nd volta, should have MN 315, not MN 316.
+INCORRECT_VOLTA_MN_WARNING (2, 344) ms3.Parse.beethoven_eroica_variations_op35.15-variations-and-fugue-in-e-flat-major-op-35-eroica-variations-ludwig-van-beethoven
+	MC 344, the 1st measure of a 2nd volta, should have MN 343, not MN 344.
+INCORRECT_VOLTA_MN_WARNING (2, 353) ms3.Parse.beethoven_eroica_variations_op35.15-variations-and-fugue-in-e-flat-major-op-35-eroica-variations-ludwig-van-beethoven
+	MC 353, the 1st measure of a 2nd volta, should have MN 352, not MN 353.
+MCS_NOT_EXCLUDED_FROM_BARCOUNT_WARNING (1, 19, 28, 37, 46, 55, 64, 83, 92, 101, 109, 118, 137, 146, 155, 174, 183, 192, 201, 228, 237, 257, 278, 297, 317, 326, 335, 354) ms3.Parse.beethoven_eroica_variations_op35.15-variations-and-fugue-in-e-flat-major-op-35-eroica-variations-ludwig-van-beethoven
+	MCs 19, 28, 37, 46, 55, 64, 83, 92, 101, 109, 118, 137, 146, 155, 174, 183, 192, 201, 228, 237, 257, 278, 297, 317, 326, 335, 354 seem to be offset from the MN's beginning but have not been excluded from barcount. Context:
+	      mc   mn act_dur mc_offset  dont_count  numbering_offset
+	17    18   18     1/2         0        <NA>              <NA>
+	18    19   19     1/8       3/8        <NA>              <NA>
+	19    20   20     1/2         0        <NA>              <NA>
+	26    27   27     3/8         0        <NA>              <NA>
+	27    28   28     1/8       3/8        <NA>              <NA>
+	..   ...  ...     ...       ...         ...               ...
+	334  335  335     1/8       3/8        <NA>              <NA>
+	335  336  336     1/2         0        <NA>              <NA>
+	352  353  353     3/8         0        <NA>              <NA>
+	353  354  354     1/8       3/8        <NA>              <NA>
+	354  355  355     1/2         0        <NA>              <NA>
+	
+	[81 rows x 6 columns]

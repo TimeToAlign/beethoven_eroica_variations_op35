@@ -1,0 +1,194 @@
+Warnings encountered during the last execution of ms3 review
+============================================================
+
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 1, 'voice/BarLine/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 1: The missing value in 'voice/BarLine/eid' was filled with 'aaC95vtP0KJ_+WZ+Wly3ZwC', present in 'staff' [3]. In rare cases, this may lead to incorrect values in the measures table because it ambiguous which staff contains the relevant information.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 1, 'voice/KeySig/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 1: The values ['41L6gHuGh3J_7/KdsysJkRL' 'odlJBn6dipC_+RP+xuHxoVO'] in 'voice/KeySig/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 1, 'voice/TimeSig/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 1: The values ['29vBysDPCqB_SI7cM07DnHI' 'JhUqnV7QPsN_uebsY2maueM'] in 'voice/TimeSig/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 18, 'voice/BarLine/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 18: The values ['lJCUmJCZRJM_GV+YLqNIEUF' 'eXuXJpCiWuG_NlbMEhSlt9J'] in 'voice/BarLine/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 19, 'voice/BarLine/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 19: The values ['FbxTRgOVICC_YX/iBJu9BtO' 'Z9A2lDpRF+E_/BDyRrhkBbG'] in 'voice/BarLine/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 19, 'voice/BarLine/subtype') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 19: The missing value in 'voice/BarLine/subtype' was filled with 'start-repeat', present in 'staff' [2, 3]. In rare cases, this may lead to incorrect values in the measures table because it ambiguous which staff contains the relevant information.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 19, 'voice/BarLine/visible') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 19: The missing value in 'voice/BarLine/visible' was filled with '0', present in 'staff' [2, 3]. In rare cases, this may lead to incorrect values in the measures table because it ambiguous which staff contains the relevant information.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 19, 'voice/TimeSig/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 19: The values ['EWjoozH8XAF_IQB7R/cYzDE' '9NxA4BeqDJL_axD8wpAh8gE'] in 'voice/TimeSig/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 37, 'voice/BarLine/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 37: The values ['qwmxuNIuRZL_/t/gjm5PlcE' 'uVeqKh8LkeE_u29VNU4fGzG'] in 'voice/BarLine/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 37, 'voice/BarLine/subtype') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 37: The missing value in 'voice/BarLine/subtype' was filled with 'start-repeat', present in 'staff' [2, 3]. In rare cases, this may lead to incorrect values in the measures table because it ambiguous which staff contains the relevant information.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 37, 'voice/BarLine/visible') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 37: The missing value in 'voice/BarLine/visible' was filled with '0', present in 'staff' [2, 3]. In rare cases, this may lead to incorrect values in the measures table because it ambiguous which staff contains the relevant information.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 37, 'voice/TimeSig/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 37: The values ['HFx1vBQhnKC_QJDNE016cSE' 'AgnqXyQ7RiN_Mci3fvYXnwL'] in 'voice/TimeSig/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 55, 'voice/TimeSig/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 55: The values ['KzlxgbLS6FP_tc+iuBsOTOH' 'sFIW5hubXtO_s4GvpeAY95P'] in 'voice/TimeSig/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 92, 'voice/BarLine/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 92: The values ['CGPsw8A2gXB_FL73Xqix0kE' 'n+10gSqwUvC_PY2/AOFe9CK'] in 'voice/BarLine/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 92, 'voice/BarLine/subtype') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 92: The missing value in 'voice/BarLine/subtype' was filled with 'start-repeat', present in 'staff' [2, 3]. In rare cases, this may lead to incorrect values in the measures table because it ambiguous which staff contains the relevant information.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 92, 'voice/BarLine/visible') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 92: The missing value in 'voice/BarLine/visible' was filled with '0', present in 'staff' [2, 3]. In rare cases, this may lead to incorrect values in the measures table because it ambiguous which staff contains the relevant information.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 92, 'voice/TimeSig/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 92: The values ['Nkv0WBw8dr_Paqqn4ys7bI' 'GdetqkcsybG_jQj1EcCYjN'] in 'voice/TimeSig/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 110, 'voice/BarLine/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 110: The values ['8iTMxKzHiAJ_IKsVKeXWO0C' 'snwOofwJZhP_bPWD3PSI1zK'] in 'voice/BarLine/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 110, 'voice/BarLine/subtype') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 110: The missing value in 'voice/BarLine/subtype' was filled with 'start-repeat', present in 'staff' [2, 3]. In rare cases, this may lead to incorrect values in the measures table because it ambiguous which staff contains the relevant information.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 110, 'voice/BarLine/visible') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 110: The missing value in 'voice/BarLine/visible' was filled with '0', present in 'staff' [2, 3]. In rare cases, this may lead to incorrect values in the measures table because it ambiguous which staff contains the relevant information.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 110, 'voice/TimeSig/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 110: The values ['YdcxX1Tv9VJ_6hpmbOmXyzI' 'V5DBLdBTAEJ_2VtZKZnaChK'] in 'voice/TimeSig/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 123, 'voice/BarLine/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 123: The values ['VfI5Min++6G_6t4G2UdiA2' 'FJQYMTGm+p_NSQj0XpY2/G'] in 'voice/BarLine/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 123, 'voice/BarLine/visible') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 123: The missing value in 'voice/BarLine/visible' was filled with '0', present in 'staff' [2, 3]. In rare cases, this may lead to incorrect values in the measures table because it ambiguous which staff contains the relevant information.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 129, 'voice/BarLine/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 129: The values ['29KkQRXUv3E_jaAjgObOjB' '7ZzX+grbZeC_gUVHI2VqRfN'] in 'voice/BarLine/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 129, 'voice/BarLine/subtype') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 129: The missing value in 'voice/BarLine/subtype' was filled with 'start-repeat', present in 'staff' [2, 3]. In rare cases, this may lead to incorrect values in the measures table because it ambiguous which staff contains the relevant information.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 129, 'voice/BarLine/visible') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 129: The missing value in 'voice/BarLine/visible' was filled with '0', present in 'staff' [2, 3]. In rare cases, this may lead to incorrect values in the measures table because it ambiguous which staff contains the relevant information.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 129, 'voice/TimeSig/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 129: The values ['WuCnF4uhBOL_JPt3n8qd9U' 'Fp3otYnOcBF_qC2SQH1acrH'] in 'voice/TimeSig/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 147, 'voice/TimeSig/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 147: The values ['4S10XymOkNB_E3yXK/a6xaO' 'gBl6SpKX5eB_xZcVe+fr9jK'] in 'voice/TimeSig/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 165, 'voice/BarLine/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 165: The values ['8SiZOCNtxXJ_jfxc/2O6G9J' '2ipnyTE9vCK_LZWSjIfzJ7E'] in 'voice/BarLine/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 166, 'voice/TimeSig/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 166: The values ['gQcHrKkJRtJ_DLiXill3l5M' 'jSqdupQBGtE_uKmSB68sxCB'] in 'voice/TimeSig/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 174, 'voice/BarLine/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 174: The values ['lIhBFbFFaJP_geweUj0JxAI' 'qUC6vny9ZRH_2AoBVhyAMYC'] in 'voice/BarLine/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 184, 'voice/BarLine/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 184: The values ['79ELuaw181I_UVuO/9fPMzP' 'gcEutaLqvTL_o2bszpHClfO'] in 'voice/BarLine/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 184, 'voice/BarLine/subtype') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 184: The missing value in 'voice/BarLine/subtype' was filled with 'start-repeat', present in 'staff' [2, 3]. In rare cases, this may lead to incorrect values in the measures table because it ambiguous which staff contains the relevant information.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 184, 'voice/BarLine/visible') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 184: The missing value in 'voice/BarLine/visible' was filled with '0', present in 'staff' [2, 3]. In rare cases, this may lead to incorrect values in the measures table because it ambiguous which staff contains the relevant information.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 184, 'voice/TimeSig/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 184: The values ['cxUPhekJ2HD_QlAXqqBVPsO' 'xryVslxKYI_2y/vvnN0nVL'] in 'voice/TimeSig/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 209, 'voice/BarLine/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 209: The values ['FnOGPCISM8P_TbdoZYRU+bI' 'ohXNkXTRloE_OLFggphry8E'] in 'voice/BarLine/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 210, 'voice/TimeSig/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 210: The values ['TswoJK0XHWF_LkX39rrEJVL' 'Thjs3qgyg/I_XC6mfdAlJHI'] in 'voice/TimeSig/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 229, 'voice/TimeSig/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 229: The values ['jS1Oo6aVJXO_NRKo2QWNxJL' 'gov7Z+M8dwK_Zht/UPEW1r'] in 'voice/TimeSig/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 248, 'voice/BarLine/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 248: The values ['3ixjP68gJsM_Tao6b9zLTrJ' 'B/yU3RoKnPJ_FusCCFRJe/N'] in 'voice/BarLine/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 249, 'voice/TimeSig/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 249: The values ['UeUeovT0dwC_dWy0FrLGCNC' 'ns3YhVWhyH_gqSjqVULBkF'] in 'voice/TimeSig/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 269, 'voice/BarLine/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 269: The values ['JmCFy1tAWuB_KTWqIFfjNQB' '+mKfR8CiAwP_zYcaVxmBdJH'] in 'voice/BarLine/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 270, 'voice/TimeSig/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 270: The values ['T6b6w2TT4rG_Tzg2hcyOZxB' '/jueEcgFPdP_QyN6Dg/ko2P'] in 'voice/TimeSig/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 288, 'voice/BarLine/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 288: The values ['YMlP7VehKzB_bi/VHmOGhkD' 'I20vGIjaYyK_ilFWoAyFfyO'] in 'voice/BarLine/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 289, 'voice/TimeSig/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 289: The values ['HkkXXmZvZ2D_rBzEYyRJA3E' '7i9UGH5cZZB_6hdgHe8IT+L'] in 'voice/TimeSig/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 308, 'voice/BarLine/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 308: The values ['+zQTnRaSg/I_jGDJJdcY98K' 'jayxGNgGYoN_gr0rIUFUxcN'] in 'voice/BarLine/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 309, 'voice/TimeSig/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 309: The values ['n9SXi5WU0tP_8cBza3pkplE' 'hZTSWyNfnwI_rntAk1T36KO'] in 'voice/TimeSig/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 327, 'voice/TimeSig/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 327: The values ['rRn88/jeGBH_rJXFu6IUq0C' 'PnNkdzsLdTN_t1b4hMyHr9F'] in 'voice/TimeSig/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 336, 'voice/BarLine/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 336: The values ['O/zluNtlB1P_XcxhEDrQNDM' 'M9p99ywS1BF_Fg++HsIvqHH'] in 'voice/BarLine/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 345, 'voice/BarLine/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 345: The values ['/UJoIq+qG2_vddbhc8oFNB' 'ocjQVSWnFpO_PqOLFGRwMyN'] in 'voice/BarLine/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 346, 'voice/KeySig/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 346: The values ['t9PRT0jjdlE_66xA0pBoE1C' 'tVqq9FeVH1K_SXZzM9YgBrE'] in 'voice/KeySig/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 346, 'voice/TimeSig/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 346: The values ['yXK/w/qdYiJ_KtddktgKwPD' 'wmeP20UxCvN_aoEoXcyHXBL'] in 'voice/TimeSig/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 378, 'voice/BarLine/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 378: The values ['OZrLqcS+J6M_d5wepiSVsBD' 'ZAdS2ZcJ7HF_lqX1MzwkIFB'] in 'voice/BarLine/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 379, 'voice/KeySig/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 379: The values ['BRvN1KQ+c+D_mLdwXFxgYIB' '38MEIiUOxKB_kov8Tid5cIH'] in 'voice/KeySig/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 379, 'voice/TimeSig/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 379: The values ['pzpIkD+aUDM_CNEftQBxInC' 'YyjNwo6tKpM_w1jsw2C+q1K'] in 'voice/TimeSig/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 393, 'voice/BarLine/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 393: The values ['Sn1bZZPhDoE_gOGrdNJGjkC' 'MxEhMKYghmM_w7BNpBMGanH'] in 'voice/BarLine/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 393, 'voice/BarLine/visible') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 393: The missing value in 'voice/BarLine/visible' was filled with '0', present in 'staff' [2, 3]. In rare cases, this may lead to incorrect values in the measures table because it ambiguous which staff contains the relevant information.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 419, 'voice/BarLine/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 419: The values ['ARRy5lrWsFJ_EnFwf9J+ikF' '5/S6MPJdmPG_uD+ePFC7cMH'] in 'voice/BarLine/eid' of 
+	 'staff' [2, 3] are lost.
+COMPETING_MEASURE_INFO_WARNING (9, 'mc', 420, 'voice/TimeSig/eid') ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	mc 420: The values ['tj2TkKlw/oK_xciDxoRuhiE' 'cgwfUXEWGeJ_VAkWWLtfjt'] in 'voice/TimeSig/eid' of 
+	 'staff' [2, 3] are lost.
+VOLTAS_WITH_DIFFERING_LENGTHS_WARNING (4, 217) ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	Volta group of MC 217 contains voltas with different lengths: [2, 1] Check for correct computation of MNs and copy this message into an IGNORED_WARNINGS file to make the warning disappear.
+VOLTAS_WITH_DIFFERING_LENGTHS_WARNING (4, 237) ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	Volta group of MC 237 contains voltas with different lengths: [1, 2] Check for correct computation of MNs and copy this message into an IGNORED_WARNINGS file to make the warning disappear.
+VOLTAS_WITH_DIFFERING_LENGTHS_WARNING (4, 246) ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	Volta group of MC 246 contains voltas with different lengths: [2, 1] Check for correct computation of MNs and copy this message into an IGNORED_WARNINGS file to make the warning disappear.
+VOLTAS_WITH_DIFFERING_LENGTHS_WARNING (4, 267) ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	Volta group of MC 267 contains voltas with different lengths: [2, 1] Check for correct computation of MNs and copy this message into an IGNORED_WARNINGS file to make the warning disappear.
+VOLTAS_WITH_DIFFERING_LENGTHS_WARNING (4, 297) ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	Volta group of MC 297 contains voltas with different lengths: [2, 1] Check for correct computation of MNs and copy this message into an IGNORED_WARNINGS file to make the warning disappear.
+INCORRECT_VOLTA_MN_WARNING (2, 219) ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	MC 219, the 1st measure of a 2nd volta, should have MN 193, not MN 194.
+INCORRECT_VOLTA_MN_WARNING (2, 248) ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	MC 248, the 1st measure of a 2nd volta, should have MN 218, not MN 219.
+INCORRECT_VOLTA_MN_WARNING (2, 259) ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	MC 259, the 1st measure of a 2nd volta, should have MN 227, not MN 228.
+INCORRECT_VOLTA_MN_WARNING (2, 260) ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	MC 260, the 2nd measure of a 2nd volta, should have MN 228, not MN 229.
+INCORRECT_VOLTA_MN_WARNING (2, 269) ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	MC 269, the 1st measure of a 2nd volta, should have MN 236, not MN 237.
+INCORRECT_VOLTA_MN_WARNING (2, 279) ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	MC 279, the 1st measure of a 2nd volta, should have MN 246, not MN 247.
+INCORRECT_VOLTA_MN_WARNING (2, 299) ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	MC 299, the 1st measure of a 2nd volta, should have MN 263, not MN 264.
+MCS_NOT_EXCLUDED_FROM_BARCOUNT_WARNING (1, 270) ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	MC 270 seems to be offset from the MN's beginning but has not been excluded from barcount. Context:
+	      mc   mn act_dur mc_offset  dont_count  numbering_offset
+	268  269  237     3/8         0           1              <NA>
+	269  270  238     1/8       3/8        <NA>              <NA>
+	270  271  239     1/2         0        <NA>              <NA>
+FIRST_BAR_MISSING_TEMPO_MARK_WARNING (29,) ms3.Parse.beethoven_eroica_variations_op35.Beethoven_op35_Forberg1922edition_full
+	No metronome mark found in the first measure nor anywhere else in the score.
