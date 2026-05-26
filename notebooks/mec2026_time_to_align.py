@@ -86,9 +86,10 @@ per_variation_controller
 #
 # This is where approaches diverge. Var. XIV of Op. 35 has been aligned and
 # analysed by several communities, each working from its own copies of the files,
-# in its own format, with its own tool. The two loaders below each ingest one
-# such community's artifacts — *for the same variation* — and arrange them as one
-# `AlignmentBundle`. The point of the workshop is what they share and how
+# in its own format, with its own tool. The loaders below each ingest one such
+# community's artifacts and arrange them as one `AlignmentBundle` — the first two
+# for this single variation, the last spanning the whole opus. The point of the
+# workshop is what they share and how
 # differently they reach it (see this repository's README, axes **A** and **B**).
 #
 # Each demonstration is deliberately one cell: create the loader, show the
@@ -101,7 +102,12 @@ per_variation_controller
 # All alignment artifacts live in this repository under `variation_14/`.
 
 # %%
-from timetoalign.loader.alignment import MatchfileLoader, MpmLoader  # noqa: E402
+from timetoalign.alignment.claims import MatchClaim  # noqa: E402
+from timetoalign.loader.alignment import (  # noqa: E402
+    ListenHereLoader,
+    MatchfileLoader,
+    MpmLoader,
+)
 
 VAR14 = Path("../variation_14").resolve()  # noqa: E402
 
@@ -175,3 +181,43 @@ claims = bundle_mpm.cross_group_claims
 # nothing in the workshop forces the approaches to stand awkwardly side by side.
 # The third approach — audio-to-audio alignment of the mdw recordings, spanning
 # the *whole* opus rather than one variation — joins them next.
+
+# %% [markdown]
+# ## Audio-to-audio — six recordings, the whole opus (*Listen Here!*)
+#
+# The first two approaches aligned a *score* to performances of a single
+# variation. *Listen Here!* does something different: it aligns **recordings to
+# each other** — no score — across the **whole** set of variations. Six mdw
+# recordings of the complete Op. 35 are warped onto one shared reference grid, so
+# every recording is tied to every other by a synchronous `MatchClaim` at each
+# grid column — a *complete pairwise topology* of `C(6, 2) = 15` pairs × the
+# grid's columns, well over a million claims. They are held columnar in a
+# `MatchClaimField`, reached through the uniform `get_field` API, never exploded
+# into a million Python objects.
+
+# %%
+listen_here_loader = ListenHereLoader.from_file(
+    Path("../full/alignment_data/listen_here/alignment.json").resolve()
+)
+bundle_listen_here = listen_here_loader.create_bundle()
+bundle_listen_here
+
+# %%
+field = listen_here_loader.get_field(MatchClaim)
+
+{
+    "recordings": len(listen_here_loader.recording_keys),
+    "reference recording": listen_here_loader.reference,
+    "pairwise claims (15 pairs × grid columns)": len(field),
+}
+
+# %% [markdown]
+# ---
+#
+# Three approaches, three shapes of alignment — score↔performance note matches, a
+# modelled-plus-observed performance, and a scoreless web of recordings warped
+# onto one another — and every one lands in the same `AlignmentBundle`: grouped
+# timelines, units linked by `ConversionMap`s, relationships carried as
+# `MatchClaim`s (a handful in a list, or a million in a column). Place a point on
+# any timeline in any of them and read it on the others with a single
+# `get_matchstamp_at(...)` call.
