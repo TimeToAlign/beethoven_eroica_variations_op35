@@ -72,35 +72,14 @@ per_variation_controller
 # All alignment artifacts live in this repository under `variation_14/`.
 
 # %%
-from timetoalign.alignment.claims import MatchClaim  # noqa: E402
-from timetoalign.loader.alignment import (  # noqa: E402
+from timetoalign.alignment.claims import MatchClaim
+from timetoalign.loader.alignment import (
     ListenHereLoader,
     MatchfileLoader,
     MpmLoader,
 )
 
-VAR14 = Path("../variation_14").resolve()  # noqa: E402
-
-# %% [markdown]
-# ## Note alignment, five recordings (*parangonar* / Vienna `.match`)
-#
-# *parangonar* aligns the score to each performance note by note and writes the correspondences as Vienna `.match` files. `MatchfileLoader` reads all five recordings in one `load()` call, producing one `AlignmentBundle` with a shared score timeline and one performance timeline per recording, linked by a `MatchClaim` per matched note and a `NOMATCH` per unmatched note.
-
-# %%
-match_files = sorted((VAR14 / "alignment_data" / "majority_match").glob("*.match"))
-bundle_match = MatchfileLoader().load(*match_files).create_alignment_bundle()
-bundle_match
-
-# %%
-claims = bundle_match.cross_group_claims
-
-{
-    "total claims": len(claims),
-    "synchronous (matched)": sum(1 for c in claims if c.is_synchronous),
-    "NOMATCH (score-only or performance-only)": sum(
-        1 for c in claims if not c.is_synchronous
-    ),
-}
+VAR14 = Path("../variation_14").resolve()
 
 # %% [markdown]
 # ## A modelled and an observed performance (MPM-Toolbox)
@@ -147,4 +126,25 @@ field = listen_here_loader.get_field(MatchClaim)
     "recordings": len(listen_here_loader.recording_keys),
     "reference recording": listen_here_loader.reference,
     "pairwise claims (15 pairs × grid columns)": len(field),
+}
+
+# %% [markdown]
+# ## Note alignment, five recordings (*parangonar* / Vienna `.match`)
+#
+# *parangonar* aligns the score to each performance note by note and writes the correspondences as Vienna `.match` files. `MatchfileLoader` reads all five recordings in one `load()` call, producing one `AlignmentBundle` with a shared score timeline and one performance timeline per recording, linked by a `MatchClaim` per matched note and a `NOMATCH` per unmatched note.
+
+# %%
+match_files = sorted((VAR14 / "alignment_data" / "majority_match").glob("*.match"))
+bundle_match = MatchfileLoader().load(*match_files).create_alignment_bundle()
+bundle_match
+
+# %%
+claims = bundle_match.cross_group_claims
+
+{
+    "total claims": len(claims),
+    "synchronous (matched)": sum(1 for c in claims if c.is_synchronous),
+    "NOMATCH (score-only or performance-only)": sum(
+        1 for c in claims if not c.is_synchronous
+    ),
 }
