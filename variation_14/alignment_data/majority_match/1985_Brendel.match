@@ -1,7 +1,7 @@
 info(matchFileVersion,1.0.0).
 info(piece,Eroica_Variation_No_14).
 info(scoreFileName,-).
-info(midiFileName,-).
+info(midiFileName,1985_Brendel.mid).
 info(composer,Beethoven).
 info(performer,{'1985_Brendel'}).
 info(midiClockUnits,480).

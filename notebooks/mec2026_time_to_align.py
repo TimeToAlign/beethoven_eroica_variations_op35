@@ -77,7 +77,7 @@ per_variation_controller
 # %% [markdown]
 # ---
 #
-# # Three communities, one variation
+# # Several communities, one variation
 #
 # Everything above loaded the *score* — in several editions and formats — and
 # recovered its **flow** (the folded page versus the unfolded performance). Flow
@@ -86,7 +86,7 @@ per_variation_controller
 #
 # This is where approaches diverge. Var. XIV of Op. 35 has been aligned and
 # analysed by several communities, each working from its own copies of the files,
-# in its own format, with its own tool. The three loaders below each ingest one
+# in its own format, with its own tool. The two loaders below each ingest one
 # such community's artifacts — *for the same variation* — and arrange them as one
 # `AlignmentBundle`. The point of the workshop is what they share and how
 # differently they reach it (see this repository's README, axes **A** and **B**).
@@ -98,48 +98,39 @@ per_variation_controller
 # %% [markdown]
 # ## Setup
 #
-# The three corpora are fetched on demand and cached locally.
+# All alignment artifacts live in this repository under `variation_14/`.
 
 # %%
-from timetoalign.loader.alignment import (  # noqa: E402
-    MpmLoader,
-    ParangonadaLoader,
-    PerformancePrecisionLoader,
-)
-from timetoalign.testdata import ensure_data  # noqa: E402
+from timetoalign.loader.alignment import MatchfileLoader, MpmLoader  # noqa: E402
+
+VAR14 = Path("../variation_14").resolve()  # noqa: E402
 
 # %% [markdown]
-# ## A — note alignment, five recordings (*parangonar* / *parangonada*)
+# ## A — note alignment, five recordings (*parangonar* / Vienna `.match`)
 #
-# *parangonar* aligns the score to a performance **note by note** and exports a
-# *parangonada* CSV triple (score notes, performed notes, correspondences). Five
-# recordings spanning six decades, each tied to the one shared score by a
-# synchronous `MatchClaim` per matched note and a `NOMATCH` per gap. **Axis B:**
-# each performance also carries its measured per-beat tempo (BPM) and dynamics
-# (velocity) as events.
+# *parangonar* aligns the score to each performance **note by note** and writes
+# the correspondences as Vienna `.match` files. Five recordings spanning six
+# decades, each tied to the one shared score by a synchronous `MatchClaim` per
+# matched note and a `NOMATCH` per unmatched note. `MatchfileLoader` reads all
+# five `.match` files in a single `load()` call and assembles them into one
+# `AlignmentBundle` with a shared score timeline and one performance timeline
+# per recording.
 
 # %%
-parangonada_root = ensure_data("parangonar")
-bundle_parangonada = ParangonadaLoader.from_file(
-    parangonada_root / "Beethoven_Eroica_op35-cpjku"
-).create_bundle()
-bundle_parangonada
-
-# %% [markdown]
-# ## A — note **and** bar **and** beat, seven recordings (CPJKU *Performance Precision*)
-#
-# The same alignment problem, attacked at **three granularities at once**: every
-# recording is aligned to the score at note, bar, and beat level, and each
-# `MatchClaim` is tagged with the granularity that produced it. Seven recordings,
-# a few thousand claims. This is the approach that aligns *unique onsets* and
-# *beats* as well as notes — several of axis A's rungs in a single corpus.
+match_files = sorted((VAR14 / "alignment_data" / "majority_match").glob("*.match"))
+bundle_match = MatchfileLoader().load(*match_files).create_alignment_bundle()
+bundle_match
 
 # %%
-performance_precision_dir = ensure_data("performance_precision")
-bundle_performance_precision = PerformancePrecisionLoader.from_file(
-    performance_precision_dir
-).create_bundle()
-bundle_performance_precision
+claims = bundle_match.cross_group_claims
+
+{
+    "total claims": len(claims),
+    "synchronous (matched)": sum(1 for c in claims if c.is_synchronous),
+    "NOMATCH (score-only or performance-only)": sum(
+        1 for c in claims if not c.is_synchronous
+    ),
+}
 
 # %% [markdown]
 # ## A + B — a modelled performance and an observed one (MPM-Toolbox)
@@ -153,23 +144,34 @@ bundle_performance_precision
 # just measured features, but a formal performance model alongside the observation.
 
 # %%
-mpm_root = ensure_data("mpm_toolbox")
 mpr = (
-    mpm_root
-    / "MPRproject_1971Curzon_VariationXIV"
+    VAR14
+    / "performance_data"
+    / "mpm_toolbox"
     / "Beethoven_op35_1971Curzon_Var14only.mpr"
 )
 bundle_mpm = MpmLoader.from_file(mpr).create_bundle()
 bundle_mpm
 
+# %%
+claims = bundle_mpm.cross_group_claims
+
+{
+    "total claims": len(claims),
+    "synchronous (matched)": sum(1 for c in claims if c.is_synchronous),
+    "NOMATCH (score-only or performance-only)": sum(
+        1 for c in claims if not c.is_synchronous
+    ),
+}
+
 # %% [markdown]
 # ---
 #
-# Three corpora, three formats, three tools, three notions of *what to align* and
-# *what to measure* — and three `AlignmentBundle`s with the **same** shape:
+# Two corpora, two formats, two tools, two notions of *what to align* and
+# *what to measure* — and two `AlignmentBundle`s with the **same** shape:
 # grouped timelines, units linked by `ConversionMap`s, performances tied to the
 # score by `MatchClaim`s. Because they share that shape, a single score position
 # resolves across any of them with one call (`bundle.get_matchstamp_at(...)`), and
 # nothing in the workshop forces the approaches to stand awkwardly side by side.
-# The fourth approach — audio-to-audio alignment of the mdw recordings, spanning
+# The third approach — audio-to-audio alignment of the mdw recordings, spanning
 # the *whole* opus rather than one variation — joins them next.
