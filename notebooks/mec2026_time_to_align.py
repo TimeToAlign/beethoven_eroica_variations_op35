@@ -85,6 +85,14 @@ VAR14 = Path("../variation_14").resolve()
 # ## A modelled and an observed performance (MPM-Toolbox)
 #
 # An MPM-Toolbox project carries two accounts of one recording: a modelled performance overlay (`.mpm` — expressive markup plus a quarters→seconds tempo curve) and an observed audio-to-score alignment (`.mpr`). The resulting bundle spans three domains — logical (score), physical (performance seconds/samples), and graphical (the recording's spectrogram as a pixel axis).
+#
+# | Timeline ID | Unit | Represented file |
+# |---|---|---|
+# | `score:clt1` | quarters | `Beethoven_op35_1971Curzon_Var14only.msm` (score notes; `.mpm` tempo curve) |
+# | `score:dlt1` | ticks | `Beethoven_op35_1971Curzon_Var14only.msm` (score notes; `.mpm` markup) |
+# | `perf:cpt1` | seconds | `Beethoven_op35_1971Curzon_Var14only.mpr` (observed onsets) |
+# | `perf:dpt1` | samples | `Beethoven_op35_1971Curzon_Var14only.mpr` (observed onsets); sample rate from `audio/DECCASXL6523_Curzon_Var14.wav` |
+# | `perf:dgt1` | pixels | `audio/DECCASXL6523_Curzon_Var14.png` (spectrogram) |
 
 # %%
 mpr = (
@@ -111,6 +119,15 @@ claims = bundle_mpm.cross_group_claims
 # ## Audio-to-audio alignment, the whole opus (*Listen Here!*)
 #
 # *Listen Here!* aligns recordings **to each other** — no score — across the whole set of variations. Six mdw recordings of the complete Op. 35 are warped onto one shared reference grid, tying every recording to every other by a synchronous `MatchClaim` at each grid column: a complete pairwise topology of `C(6, 2) = 15` pairs × the grid's columns, over a million claims. They are held columnar in a `MatchClaimField`, reached through the uniform `get_field` API rather than exploded into Python objects.
+#
+# | Timeline ID | Represented file |
+# |---|---|
+# | `mdw-Chang-Gyu-LEE:cpt1` | `mdw-Chang-Gyu-LEE.mp3` |
+# | `mdw-Hyo-Eun-PARK:cpt1` | `mdw-Hyo-Eun-PARK.mp3` |
+# | `mdw-Martin-NÖBAUER:cpt1` | `mdw-Martin-NÖBAUER.mp3` |
+# | `mdw-Seika-ISHIDA:cpt1` | `mdw-Seika-ISHIDA.mp3` |
+# | `mdw-Wataru-MASHIMO:cpt1` | `mdw-Wataru-MASHIMO.mp3` (reference) |
+# | `mdw-Yau-Nam-NG:cpt1` | `mdw-Yau-Nam-NG.mp3` |
 
 # %%
 listen_here_loader = ListenHereLoader.from_file(
@@ -132,6 +149,15 @@ field = listen_here_loader.get_field(MatchClaim)
 # ## Note alignment, five recordings (*parangonar* / Vienna `.match`)
 #
 # *parangonar* aligns the score to each performance note by note and writes the correspondences as Vienna `.match` files. `MatchfileLoader` reads all five recordings in one `load()` call, producing one `AlignmentBundle` with a shared score timeline and one performance timeline per recording, linked by a `MatchClaim` per matched note and a `NOMATCH` per unmatched note.
+#
+# | Timeline ID | Represented file |
+# |---|---|
+# | `score:Eroica_Variation_No_14` | shared score (from all `.match` files) |
+# | `perf:1966_Szegedi` | `1966_Szegedi.match` |
+# | `perf:1970_Gould` | `1970_Gould.match` |
+# | `perf:1971_Curzon` | `1971_Curzon.match` |
+# | `perf:1985_Brendel` | `1985_Brendel.match` |
+# | `perf:2023_Hewitt` | `2023_Hewitt.match` |
 
 # %%
 match_files = sorted((VAR14 / "alignment_data" / "majority_match").glob("*.match"))
