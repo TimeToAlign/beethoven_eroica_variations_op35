@@ -35,16 +35,9 @@
 # ## Setup
 
 # %%
-from fractions import Fraction
 from pathlib import Path
 
-import pandas as pd
-
-from timetoalign import Coordinate, TimeUnit
-from timetoalign.core.enums import ActivationCondition, FlowControlElement, FlowMode
 from timetoalign.loader.score import TSVLoader
-from timetoalign.timelines.flow import FlowMap, compute_qb_sections
-from timetoalign.timelines.flowcontrol import Break, Jump
 
 DATA_DIR = Path("../full/measures").resolve()
 FULL_TSV = DATA_DIR / "Beethoven_op35_Forberg1922edition_full.measures.tsv"
